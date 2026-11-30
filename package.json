@@ -1,0 +1,33 @@
+{
+  "name": "pokerface",
+  "version": "0.1.0",
+  "private": true,
+  "description": "No-limit Texas Hold'em for 4-8 players with a built-in coach (win odds, recommendations, per-street roadmap). Engine is server-ready for future multiplayer.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "simulate": "node scripts/simulate.ts",
+    "gen:preflop": "node scripts/gen-preflop-ranks.ts"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
